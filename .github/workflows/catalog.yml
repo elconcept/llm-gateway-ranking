@@ -1,0 +1,107 @@
+name: Discover, audit and publish
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    branches: [main]
+    paths: ['scripts/**','catalog/**','web/**','tests/**','.github/workflows/catalog.yml']
+permissions:
+  contents: read
+concurrency:
+  group: gateway-catalog
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v && python -m compileall -q scripts && node --check web/app.js
+      - id: plan
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BATCH_SIZE: '100'
+        run: python scripts/discover.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discovery
+          path: out/discovery.json
+  audit:
+    needs: discover
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      models: read
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix: ${{ fromJSON(needs.discover.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+          AUDIT_MODEL: ${{ vars.AUDIT_MODEL }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          TARGET: ${{ matrix.repo }}
+        run: python scripts/audit.py "$TARGET"
+      - uses: actions/upload-artifact@v4
+        if: always() && matrix.repo != 'none'
+        with:
+          name: audit-${{ matrix.slug }}
+          path: out/results/*.json
+          if-no-files-found: warn
+  publish:
+    needs: [discover,audit]
+    if: always() && needs.discover.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: discovery
+          path: out
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: audit-*
+          path: out/results
+          merge-multiple: true
+      - run: |
+          mkdir -p site
+          cp web/* site/
+          touch site/.nojekyll
+          python scripts/publish.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/catalog.json
+          git diff --cached --quiet || git commit -m 'data: refresh gateway catalog'
+          git push origin HEAD:main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      - run: curl --fail --retry 5 --retry-delay 10 'https://elconcept.github.io/llm-gateway-ranking/data/catalog.json' -o /tmp/catalog.json && python -c "import json; d=json.load(open('/tmp/catalog.json')); assert d['projects']; print(d['counts'])"
