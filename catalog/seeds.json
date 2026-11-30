@@ -1,0 +1,347 @@
+[
+  {
+    "repo": "berriAI/litellm",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "Portkey-AI/gateway",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "maximhq/bifrost",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "cheaper-inference/OmniRoute",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "decolua/9router",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "QuantumNous/new-api",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "songquanpeng/one-api",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "tensorzero/tensorzero",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "Helicone/helicone",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "envoyproxy/ai-gateway",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "alibaba/higress",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "Kong/kong",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "apache/apisix",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "agentgateway/agentgateway",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "aigateway/aigateway",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "invariantlabs-ai/invariant-gateway",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "microsoft/llm-gateway",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "llm-proxy/llm-proxy",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "fynnfluegge/llm-gateway",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "michiel/llm-gateway",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "MoonshotAI/moonshot-gateway",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "vllm-project/semantic-router",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "lmsys/RouteLLM",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "katanemo/archgw",
+    "type": "gateway",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "router-for-me/CLIProxyAPI",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "Wei-Shaw/sub2api",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "kittors/CliRelay",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "playgrndlabs/sub2api",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "aio-proxy/aio-proxy",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "kiss-kedaya/sub2api",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "manaflow-ai/subrouter",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "GXDEVS/grouter",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "nyroway/nyro",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "automazeio/vibeproxy",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "justlovemaki/AIClient-2-API",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "lbjlaq/Antigravity-Manager",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "musistudio/claude-code-router",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "jwadow/kiro-gateway",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "benedictking/ccx",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "zatxm/aiproxy",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "LeenHawk/gproxy",
+    "type": "cli-subscription",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "Xerxes-2/clewdr",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "lanqian528/chat2api",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "Octo-Lex/ChatGPT-Web2API",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "Amm1rr/WebAI-to-API",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "adryfish/llm-web-api",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "acheong08/ChatGPT",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "acheong08/EdgeGPT",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "aurora-develop/aurora",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "yym68686/uni-api",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "xtekky/gpt4free",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "zhile-io/pandora",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "xyhelper/chatgpt-proxy-server",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "easychen/openai-api-proxy",
+    "type": "web-to-api",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "snailyp/gemini-balance",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "PublicAffairs/openai-gemini",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "Brioch/gemini-openai-proxy",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "ubaltaci/gemini-cli-proxy",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "gzzhongqi/geminicli2api",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "hankchiutw/copilot-proxy",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "BjornMelin/github-copilot-proxy",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "lutzleonhardt/copilot-proxy",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "CNFlyCat/GrokProxy",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "JiuZ-Chn/Cursor-To-OpenAI",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "J1aDong/codexProxy",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "Gomodel/gomodel",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "tbphp/gpt-load",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "mudler/LocalAI",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  },
+  {
+    "repo": "go-skynet/LocalAI",
+    "type": "router-proxy",
+    "origin": "seed/discovery candidate"
+  }
+]

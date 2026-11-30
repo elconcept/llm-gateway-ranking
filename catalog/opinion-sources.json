@@ -1,0 +1,36 @@
+{
+  "berriAI/litellm": [
+    {
+      "url": "https://wetheflywheel.com/en/comparisons/litellm-alternatives",
+      "note": "Comparison; verify independence and current accuracy"
+    },
+    {
+      "url": "https://taku.ai/blog/litellm-alternatives",
+      "note": "Commercial vendor comparison; not independent"
+    }
+  ],
+  "maximhq/bifrost": [
+    {
+      "url": "https://ossroster.com/tools/bifrost",
+      "note": "Third-party overview, not verified user experience"
+    }
+  ],
+  "cheaper-inference/OmniRoute": [
+    {
+      "url": "https://www.youtube.com/watch?v=bYThDecStJw",
+      "note": "Practitioner comparison found via Tavily; verify transcript and independence"
+    }
+  ],
+  "router-for-me/CLIProxyAPI": [
+    {
+      "url": "https://www.youtube.com/watch?v=bYThDecStJw",
+      "note": "Practitioner comparison found via Tavily; verify transcript and independence"
+    }
+  ],
+  "decolua/9router": [
+    {
+      "url": "https://www.youtube.com/watch?v=bYThDecStJw",
+      "note": "Practitioner comparison found via Tavily; verify transcript and independence"
+    }
+  ]
+}
